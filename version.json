@@ -1,11 +1,24 @@
 {
-  "version": "0.11.0",
-  "nummer": 1100,
-  "url": "https://raw.githubusercontent.com/alyric123/flugradar-firmware/main/firmware/flugradar-0.11.0.bin",
-  "groesse": 2887680,
-  "text": "Neu: Werkseinstellungen unter SYSTEM – setzt das Flugradar auf den Auslieferungszustand zurück",
-  "datum": "2026-10-30",
+  "version": "0.12.0",
+  "nummer": 1200,
+  "url": "https://raw.githubusercontent.com/alyric123/flugradar-firmware/main/firmware/flugradar-0.12.0.bin",
+  "groesse": 2953216,
+  "text": "Neu: Diagnose unter SYSTEM – zeigt, wie zuverlässig das Flugradar läuft",
+  "datum": "2026-11-18",
   "aenderungen": [
+    {
+      "version": "0.12.0",
+      "nummer": 1200,
+      "datum": "2026-11-18",
+      "punkte": [
+        "Neu: Diagnose unter SYSTEM – zeigt, wie zuverlässig das Flugradar läuft",
+        "Unter SYSTEM steht jetzt, warum das Gerät zuletzt gestartet ist (z. B. Einschalten, Update, Watchdog)",
+        "Diagnose: Neustarts, Ausfälle der Datenquellen, WLAN-Signal, freier Speicher und Hänger – heute und für 7 Tage",
+        "Diagnose: wie oft eine Route gefunden wurde, nicht zur Flugrichtung passte oder unbekannt war",
+        "Neu: Nutzungsdaten – nur wenn du zustimmst, schickt das Flugradar einmal am Tag diese Zahlen an den Entwickler (ohne Standort, WLAN-Name oder einzelne Flugzeuge). Die Frage kommt einmal nach dem Update, ändern unter GERÄT",
+        "Diagnose: BERICHT zeigt genau, was gesendet wird"
+      ]
+    },
     {
       "version": "0.11.0",
       "nummer": 1100,
