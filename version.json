@@ -1,11 +1,20 @@
 {
-  "version": "0.13.0",
-  "nummer": 1300,
-  "url": "https://raw.githubusercontent.com/alyric123/flugradar-firmware/main/firmware/flugradar-0.13.0.bin",
+  "version": "0.13.1",
+  "nummer": 1301,
+  "url": "https://raw.githubusercontent.com/alyric123/flugradar-firmware/main/firmware/flugradar-0.13.1.bin",
   "groesse": 3149824,
-  "text": "Neu: Couchmodus – das Flugzeug ganz groß und ohne Karte, vom Sofa aus lesbar. Dazu mehrere Fehler behoben",
+  "text": "Neu: Update-Hinweis auch im Couchmodus – oben rechts neben der Uhr, solange ein Update bereitsteht",
   "datum": "2026-12-09",
   "aenderungen": [
+    {
+      "version": "0.13.1",
+      "nummer": 1301,
+      "datum": "2026-12-09",
+      "punkte": [
+        "Neu: Update-Hinweis auch im Couchmodus – oben rechts neben der Uhr, solange ein Update bereitsteht",
+        "Verbessert: Höhe, Tempo und Entfernung stoßen im Couchmodus nicht mehr aneinander"
+      ]
+    },
     {
       "version": "0.13.0",
       "nummer": 1300,
@@ -112,14 +121,6 @@
         "Statistikseiten übersichtlicher: große Zahlen oben, Tabellen darunter",
         "Flugzeugtypen ausgeschrieben (Airbus A320neo statt A20N)",
         "Neue Einstellungen unter Gerät: Helligkeit, Bild drehen, täglicher Neustart, Bildschirm putzen"
-      ]
-    },
-    {
-      "version": "0.7.0",
-      "nummer": 700,
-      "datum": "2026-10-26",
-      "punkte": [
-        "Erste Version auf dem Gerät: Karte, Flugzeuge, Routen, Statistik, Sammelalbum, Einrichtung per QR-Code"
       ]
     }
   ]
