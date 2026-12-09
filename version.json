@@ -1,11 +1,26 @@
 {
-  "version": "0.12.0",
-  "nummer": 1200,
-  "url": "https://raw.githubusercontent.com/alyric123/flugradar-firmware/main/firmware/flugradar-0.12.0.bin",
-  "groesse": 2953216,
-  "text": "Neu: Diagnose unter SYSTEM – zeigt, wie zuverlässig das Flugradar läuft",
-  "datum": "2026-11-18",
+  "version": "0.13.0",
+  "nummer": 1300,
+  "url": "https://raw.githubusercontent.com/alyric123/flugradar-firmware/main/firmware/flugradar-0.13.0.bin",
+  "groesse": 3149824,
+  "text": "Neu: Couchmodus – das Flugzeug ganz groß und ohne Karte, vom Sofa aus lesbar. Dazu mehrere Fehler behoben",
+  "datum": "2026-12-09",
   "aenderungen": [
+    {
+      "version": "0.13.0",
+      "nummer": 1300,
+      "datum": "2026-12-09",
+      "punkte": [
+        "Neu: Couchmodus – das Flugzeug ganz groß und ohne Karte, vom Sofa aus lesbar. Dazu mehrere Fehler behoben",
+        "Neu: Couchmodus einschalten unter Einstellungen → ANZEIGE → Ansicht: Couch. Antippen zeigt kurz die Karte",
+        "Neu: Im Couchmodus zeigt ein Kompass, in welcher Richtung das Flugzeug von dir aus zu sehen ist, und wann es ankommt",
+        "Verbessert: Flugspur als klare Strichlinie statt als Kästen",
+        "Verbessert: Speichern läuft im Hintergrund – die Anzeige stockt nicht mehr alle 5 Minuten",
+        "Verbessert: Routen stimmen öfter – in Flughafennähe zählt, ob das Flugzeug steigt oder sinkt, und Routen werden nach 6 Stunden neu abgefragt",
+        "Behoben: seltene Abstürze beim Zeichnen der Flugspur",
+        "Behoben: Auf dieser Seite wurde am rechten Rand manchmal Text abgeschnitten"
+      ]
+    },
     {
       "version": "0.12.0",
       "nummer": 1200,
